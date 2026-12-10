@@ -19,6 +19,7 @@ HBO-ICT student from the Netherlands. Outside of school projects I like tinkerin
 ![Svelte](https://img.shields.io/badge/Svelte-161b22?style=flat-square&logo=svelte&logoColor=FF3E00)
 ![HTML5](https://img.shields.io/badge/HTML5-161b22?style=flat-square&logo=html5&logoColor=E34F26)
 ![CSS3](https://img.shields.io/badge/CSS3-161b22?style=flat-square&logo=css3&logoColor=1572B6)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-161b22?style=flat-square&logo=bootstrap&logoColor=7952B3)
 ![Hibernate](https://img.shields.io/badge/Hibernate-161b22?style=flat-square&logo=hibernate&logoColor=BCAE79)
 ![MySQL](https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql&logoColor=4479A1)
 ![Firebase](https://img.shields.io/badge/Firebase-161b22?style=flat-square&logo=firebase&logoColor=FFCA28)
